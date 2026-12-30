@@ -1,0 +1,9 @@
+﻿.pio/
+build/
+*.o
+*.elf
+*.bin
+TurtleLog_*
+gmon.out
+.DS_Store
+
